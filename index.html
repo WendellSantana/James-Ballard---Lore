@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>James Ballard | Lore</title>
+    <style>
+        :root {
+            --bg: #05030a;
+            --panel: #130a22;
+            --accent: #8b5cf6;
+            --accent-soft: #b592ff;
+            --text: #f7efff;
+            --muted: #c7b8e6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at top, #24103d 0%, var(--bg) 60%, #030205 100%);
+            padding: 24px;
+        }
+
+        .hero {
+            width: min(100%, 1000px);
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            background: rgba(19, 10, 34, 0.96);
+            border: 1px solid rgba(139, 92, 246, 0.28);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45);
+        }
+
+        .photo {
+            min-height: 250px;
+            background-image: url(./james\ chegada.png);
+            background-size: cover;
+            background-position: 47%;
+        }
+
+        .content {
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        tag {
+            display: inline-block;
+            width: fit-content;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(139, 92, 246, 0.16);
+            color: var(--accent-soft);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            line-height: 1.1;
+        }
+
+        p {
+            color: var(--muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            max-width: 34ch;
+        }
+
+        @media (max-width: 780px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .photo {
+                min-height: 280px;
+            }
+
+            .content {
+                padding: 30px 24px 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="hero">
+        <div class="photo" aria-label="Foto de destaque"></div>
+        <section class="content">
+            <span id="tag">🧙🔥Lore De um Mago Recem Acordado🔥🧙</span>
+            <h1>JAMES BALLARD</h1>
+            <p>James Ballard, um jovem estudante de ciências naturais em uma cidade pequena de interior tem sua vida virada de ponta cabeça logo após descobrir que na verdade ele não era apenas um garoto comum.</br>
+            
+            </br>Em um dia normal de aula, como de costume, James se encaminhava para sua primeira aula do dia no laboratório de necrópsia pensando que seria apenas uma aula comum, mas mal sabia ela oque o aguardava.</br>
+
+            </br>Ao se aproximar da porta do laboratório James sente seu corpo sendo puxado para o canto da sala, assustado James abre os olhos e reconhece os rostos daqueles que o haviam puxado, eram os valentões que o perseguiam a troco de nada por longos 3 anos de faculdade, enquanto os valentões o batiam e o xingavam, James lembrava-se de todos os anos de sofrimento e angustia guardados em seu peito, com um grande ódio preenchendo seu corpo, James estica sua mão em direção ao cadáver ali exposto no laboratório e como se fosse memoria muscular, comanda o cadáver para cima dos valentões, eles rapidamente soltam James e correm gritando "ELE É O DIABO, CORREEEE", James já sem forças, cai ao chão e sem acreditar no que aconteceu e ainda desnorteado saí cambaleante da sala sentido ao seu dormitório.</br>
+
+           </br>3 dias depois de um longo sono, James toma uma decisão, ele precisa sair dali o mais rápido possível, mas antes James passa na biblioteca em busca de respostas sobre oque ele é e de seu passado do qual ele não tem conhecimento, no alto da estante James sente uma forte atração por um livro velho e empoeirado, sopra sua poeira e abre a primeira pagina, e nela continha um capítulo dizendo "Bloodlines - a convergência dos astros e o sobrenatural", enquanto lia sobre os atos documentados James observa algo escondido escrito na ultima página, porém com a luz baixa da biblioteca James não conseguia ler, então jogou a lanterna de seu celular sob a página e o nome de uma cidade e um endereço aparecem, movido pela curiosidade e pela necessidade de sair dali e de se descobrir, James toma uma decisão.</br>
+
+            </br>James retorna a seu dormitório, faz as malas as pressas, passa na diretória e cancela sua matricula e cautelosamente sai da faculdade sem deixar nenhuma ponta solta, compra passagem de ônibus com dinheiro vivo a fim de evitar rastreio e parte em busca dessa cidade misteriosa.
+            Mas mal sabia ele oque o aguardava nessa nova jornada...</p>
+        </section>
+    </main>
+</body>
+</html>
